@@ -10,7 +10,7 @@ export default function Home() {
   
   return (
     <main>
-      <div>Next.js on GitHub Pages</div>
+      <div className="bg-amber-300">Next.js on GitHub Pages</div>
       <Button onClick={showMessage}>Deploy your static Next.js site to GitHub Pages.</Button>
     </main>
   );

@@ -1,6 +1,7 @@
 import '@ant-design/v5-patch-for-react-19';
+import './globals.css'
 import type { Metadata } from 'next';
-
+// @ts-ignore
 import { AntdRegistry } from '@ant-design/nextjs-registry';
 
 
